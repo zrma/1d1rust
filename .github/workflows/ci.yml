@@ -18,9 +18,10 @@ jobs:
       - uses: actions/checkout@v7.0.0
 
       - name: Setup Rust Toolchain with Clippy
-        uses: actions-rust-lang/setup-rust-toolchain@v1.17.0
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
         with:
           toolchain: stable
+          cache: false
           components: rustfmt, clippy
           rustflags: ""
 
@@ -50,9 +51,10 @@ jobs:
       - uses: actions/checkout@v7.0.0
 
       - name: Setup Rust Toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@v1.17.0
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
         with:
           toolchain: stable
+          cache: false
           rustflags: ""
 
       - name: Cache Cargo Registry and Git Data
@@ -74,10 +76,11 @@ jobs:
       - uses: actions/checkout@v7.0.0
 
       - name: Setup Rust Toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@v1.17.0
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
         with:
           # 커버리지 기준선과 같은 도구 버전으로 계측한다.
           toolchain: 1.97.1
+          cache: false
           components: llvm-tools-preview
           rustflags: ""
 
@@ -124,9 +127,10 @@ jobs:
       - uses: actions/checkout@v7.0.0
 
       - name: Setup Rust Toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@v1.17.0
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
         with:
           toolchain: stable
+          cache: false
           rustflags: ""
 
       - name: Cache Cargo Registry and Git Data
@@ -149,9 +153,10 @@ jobs:
       - uses: actions/checkout@v7.0.0
 
       - name: Setup Rust Toolchain
-        uses: actions-rust-lang/setup-rust-toolchain@v1.17.0
+        uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
         with:
           toolchain: stable
+          cache: false
           rustflags: ""
 
       - name: Cache Cargo Registry and Git Data
